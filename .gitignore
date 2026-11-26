@@ -1,0 +1,15 @@
+# Materiale di preparazione locale (non pubblicato)
+.solution/
+*_backup_*.ipynb
+
+# Dati e cache scaricati dal notebook
+UCF101_subset/
+*.tar.gz
+
+# Sistema/dev
+.DS_Store
+.claude
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
